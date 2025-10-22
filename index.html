@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Copiar Usuario</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      background-color: #f9f9f9;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Copiar usuario al portapapeles</h1>
+  <p>Haz clic en el botón para copiar:</p>
+  <button onclick="copiarTexto()">Copiar @benjamin.costilla.mp</button>
+
+  <script>
+    function copiarTexto() {
+      const texto = 'benjamin.costilla.mp';
+      navigator.clipboard.writeText(texto).then(function() {
+        alert('Texto copiado: ' + texto);
+      }, function(err) {
+        alert('Error al copiar: ', err);
+      });
+    }
+  </script>
+
+</body>
+</html>
